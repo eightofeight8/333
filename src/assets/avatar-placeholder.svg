@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" fill="none">
+  <defs>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fed7aa" />
+      <stop offset="100%" stop-color="#fdba74" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="40" fill="url(#avatarGrad)" />
+  <circle cx="200" cy="150" r="70" fill="url(#skinGrad)" />
+  <path d="M140 135 Q200 95 260 135 Q265 100 200 90 Q135 100 140 135 Z" fill="#1e293b" />
+  <circle cx="175" cy="145" r="7" fill="#0f172a" />
+  <circle cx="225" cy="145" r="7" fill="#0f172a" />
+  <path d="M180 175 Q200 195 220 175" stroke="#ea580c" stroke-width="4" stroke-linecap="round" fill="none" />
+  <rect x="155" y="132" width="38" height="24" rx="6" stroke="#0f172a" stroke-width="4" fill="none" />
+  <rect x="207" y="132" width="38" height="24" rx="6" stroke="#0f172a" stroke-width="4" fill="none" />
+  <line x1="193" y1="144" x2="207" y2="144" stroke="#0f172a" stroke-width="4" />
+  <path d="M90 350 C110 260, 290 260, 310 350 Z" fill="#0f172a" />
+  <path d="M170 250 L200 290 L230 250 Z" fill="#ffffff" />
+  <circle cx="200" cy="45" r="8" fill="#ffffff" opacity="0.4" />
+  <circle cx="340" cy="90" r="14" fill="#ffffff" opacity="0.3" />
+  <circle cx="60" cy="180" r="10" fill="#ffffff" opacity="0.25" />
+</svg>

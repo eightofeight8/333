@@ -1,0 +1,50 @@
+:root,
+[data-theme="dark"] {
+  --font-display: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --bg-primary: #070609;
+  --bg-secondary: #0d0b10;
+  --bg-card: #121016;
+  --bg-elevated: #18141e;
+  --bg-header: rgba(7, 6, 9, 0.88);
+  --text-primary: #e8e1d5;
+  --text-secondary: #9c929e;
+  --accent: #a61c34;
+  --accent-hover: #c4233f;
+  --accent-text: #d9465f;
+  --accent-soft: rgba(166, 28, 52, 0.14);
+  --accent-glow: rgba(166, 28, 52, 0.36);
+  --accent-contrast: #f4efe6;
+  --border-color: #27202d;
+  --border-ornament: #423347;
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(232, 225, 213, 0.04);
+  --atmosphere-glow: radial-gradient(ellipse 80% 45% at 50% -5%, rgba(140, 20, 44, 0.22), transparent 72%);
+  --vignette: inset 0 0 42px rgba(0, 0, 0, 0.65);
+}
+
+[data-theme="light"] {
+  --font-display: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --bg-primary: #ede7dc;
+  --bg-secondary: #e3dcd0;
+  --bg-card: #f5f0e6;
+  --bg-elevated: #faf6ee;
+  --bg-header: rgba(237, 231, 220, 0.9);
+  --text-primary: #19151c;
+  --text-secondary: #554b58;
+  --accent: #821327;
+  --accent-hover: #9e1b33;
+  --accent-text: #821327;
+  --accent-soft: rgba(130, 19, 39, 0.1);
+  --accent-glow: rgba(130, 19, 39, 0.24);
+  --accent-contrast: #f6f1e7;
+  --border-color: #c7bdb0;
+  --border-ornament: #a89989;
+  --shadow-card: 0 8px 24px rgba(25, 21, 28, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  --atmosphere-glow: radial-gradient(ellipse 80% 45% at 50% -5%, rgba(130, 19, 39, 0.09), transparent 72%);
+  --vignette: inset 0 0 28px rgba(25, 21, 28, 0.2);
+}
